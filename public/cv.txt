@@ -1,0 +1,15 @@
+Sofía Pérez Aquino
+Backend Developer | Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital
+
+Perfil
+Apasionada por el desarrollo backend, la lógica de programación, las bases de datos y la construcción de soluciones eficientes y escalables.
+
+Tecnologías
+Java, Spring Boot, JavaScript, MySQL, AWS, Railway, POO, Estructuras de Datos, Algoritmia.
+
+Proyectos destacados
+- UPsitos Market: marketplace universitario con enfoque backend y gestión de información.
+- ITSupport Web: sistema web para administración de tickets de soporte técnico.
+
+Contacto
+251243@ids.upchiapas.edu.mx
